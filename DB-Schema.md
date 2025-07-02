@@ -37,12 +37,8 @@
   
 - **User has many Tags**  
   Each tag is created by a user. The `tags` table has a `user_id` foreign key linking to `users.id`.
+
   
-- **User belongs to Role** *(if implemented)*  
-  Each user has one role assigned via a `role_id` foreign key column in the `users` table referencing `roles.id`.
-  
-- **User has many Posts, Comments, Likes** *(optional, if these tables exist)*  
-  The `posts`, `comments`, and `likes` tables have `user_id` foreign keys linking to `users.id`.
 
 ---
 
