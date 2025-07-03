@@ -93,7 +93,7 @@
 ### Associations
 
 - **Note belongs to Notebook**  
-  Each note belongs to one notebook via `notebook_id`.
+  Each note belongs to one notebook `notebook_id`.
   
 - **Note has many Tasks** *(if applicable)*  
   Tasks may be linked to notes via `note_id`.
@@ -131,7 +131,7 @@
   Each task is owned by one user (`user_id`).
   
 - **Task optionally belongs to Note**  
-  Tasks may be linked to a note via `note_id`.
+  Tasks may be linked to a note `note_id`.
 
 ---
 
@@ -155,7 +155,7 @@
   Each tag is created by one user.
   
 - **Tag has many Notes through note_tags**  
-  Many-to-many relationship with notes via the `note_tags` join table.
+  Many-to-many relationship with notes the `note_tags` join table.
 
 ---
 
