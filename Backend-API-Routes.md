@@ -63,7 +63,7 @@
 
 
 ---
-# *Bonus*
+# *Bonus Features*
 ## Filtering and Searching
 | Method         | Endpoint                                | Description                       |
 |----------------|-----------------------------------------|-----------------------------------|
@@ -71,9 +71,9 @@
 | GET            | /api/notes/search?q=...                 | Search note by keyword            |
 ---
 ## Things to note
-- all routes require authentication and are scoped for the current user
-- nested routes (notes, within notebooks) clarify resource relationships
-- tagging is managed via dedicated endpoints and for adding/removing tags from notes
-- filtering and search query parameters
+- All routes require authentication and are scoped for the current user
+- Nested routes (notes within notebooks) clarify resource relationships
+- Tagging is managed via dedicated endpoints and for adding/removing tags from notes
+- Filtering and search query parameters
 
 
