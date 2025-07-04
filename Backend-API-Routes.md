@@ -80,15 +80,9 @@
 - Nested routes (notes within notebooks) clarify resource relationships
 - Tagging is managed via dedicated endpoints and for adding/removing tags from notes
 - Filtering and search query parameters
+- All responses use JSON.
+- On errors, return a JSON object with an error or message field and an appropriate HTTP status code (e.g., 400, 401, 404)
+- For lists, return arrays under a plural key (e.g., "notes": [...]).
+- For single resources, return an object under a singular key (e.g., "note": {...}).
 
 
-<html>
-<body>
-<!--StartFragment-->
-from note | { "message": "Tag removed from note." }
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
