@@ -22,8 +22,8 @@
 - **id**: A unique integer that identifies each user. Automatically increments.
 - **email**: User's email address. Must be unique and is required for login.
 - **password_hash**: The hashed password string used for user authentication.
-- **first_name**: The user's given (first) name.
-- **last_name**: The user's family (last) name.
+- **first_name**: The user's first name.
+- **last_name**: The user's last name.
 - **created_at**: Timestamp marking when the user was created.
 - **updated_at**: Timestamp marking when the user was last updated.
 
