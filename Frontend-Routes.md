@@ -44,6 +44,6 @@
 ### Tags
 
 | Path             | Component      | Description                           |
-|------------------|----------------|---------------------------------------|                    |
+|------------------|----------------|---------------------------------------|                    
 | /tags/:tagId     | `TagDetails`   | View all notes with a specific tag    |
 | /tags/:tagId/edit | `TagForm`     | Edit tag name            |
