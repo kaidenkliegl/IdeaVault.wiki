@@ -6,8 +6,8 @@
 |----------------|--------------------------|--------------------------|----------------------------------------------------|
 | POST           | /api/auth/signup         | Register a new user      | { "user": {"id": 1, "email" : "user@email.com", "first-name": "John", "last-name": "Doe"}}
 | POST           | /api/auth/login          | Log in a user            | { "user": { "id": 1, "email": "user@email.com", "first_name": "John", "last_name": "Doe" } }
-| POST           | /api/authlogout          | Logout of current user   | { "message": "Successfully logged out." }
-| GET            | api/auth/me              | Get session user         | { "user": { "id": 1, "email": "user@email.com", "first_name": "John", "last_name": "Doe" } }
+| POST           | /api/auth/logout          | Logout of current user   | { "message": "Successfully logged out." }
+| GET            | /api/auth/me              | Get session user         | { "user": { "id": 1, "email": "user@email.com", "first_name": "John", "last_name": "Doe" } }
 
 
 
