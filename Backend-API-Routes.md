@@ -14,9 +14,9 @@
 ## Notebooks
 | Method         | Endpoint            | Description                             | Expected Response Example (JSON)
 |----------------|---------------------|-----------------------------------------|-------------------------------------------|
-| GET            | /api/notebooks      | List all notebooks for current user     | { "notebooks": [ { "id": 1, "name": "Work", "created_at": "...", "updated_at": "..." }, ... ] }
+| GET            | /api/notebooks      | List all notebooks for current user     | { "notebooks": [ { "id": 1, "user_id": 7, "name": "Work", "created_at": "...", "updated_at": "..." }, ... ] }
 | POST           | /api/notebooks      | Create a new notebook                   | { "notebook": { "id": 2, "name": "Personal", "created_at": "...", "updated_at": "..." } }
-| GET            | /api/notebooks/:id  | Get one notebook with notes             | { "notebook": { "id": 1, "name": "Work", "notes": [ ... ] } }
+| GET            | /api/notebooks/:id  | Get one notebook with notes             | { "notebook": { "id": 1, "user_id": 7 "name": "Work", "notes": [ ... ] } }
 | PUT            | /api/notebooks/:id  | Update notebook name                    | { "notebook": { "id": 1, "name": "Updated Name", "updated_at": "..." } }
 | DELETE         | /api/notebooks/:id  | Delete a notebook                       | { "message": "Notebook deleted." }
 
