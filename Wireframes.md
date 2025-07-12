@@ -1,2 +1,2 @@
 
-<img width="1366" height="7680" alt="IdeaVault_Wiki_Wireframes" src="https://github.com/user-attachments/assets/f0053cbd-c394-4b45-bb3b-13ea95129756" />
+<img width="1366" height="5376" alt="IdeaVault_Wiki_Wireframes" src="https://github.com/user-attachments/assets/f201f416-6f71-45f2-a976-bba6141614cd" />
