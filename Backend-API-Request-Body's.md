@@ -65,8 +65,8 @@
 ## Filtering and Searching
 | Method         | Endpoint                                | Expected Response Example (JSON)
 |----------------|-----------------------------------------|-------------------------------------|
-| GET            | /api/notes?tag=...&notenook=...         | _No request body_(uses query params)
-| GET            | /api/notes/search?q=...                 | _No request body_(uses query params)
+| GET            | /api/notes?tag=...&notebook=...         | _No request body(uses query params)_
+| GET            | /api/notes/search?q=...                 | _No request body(uses query params)_
 ---
 ## Things to note
 - GET routes never have a request body; use query parameters for any filters or search options.
