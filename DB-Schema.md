@@ -1,8 +1,9 @@
 
 
 #  Database Schema
-![schemaimg](https://github.com/user-attachments/assets/46da3206-b6ab-416d-ad9d-cc5746bb07ad)
 
+
+<img width="1100" height="900" alt="schm" src="https://github.com/user-attachments/assets/b04bb332-3f2d-4c40-983f-19e04bfcb3ef" />
 
 ---
 
