@@ -47,6 +47,15 @@ We will keep our state **normalized**, storing all entities by their IDs for eas
     },
     allIds: [1, ...more note IDs]
   },
+ selectedNote: {
+    id: 101,
+    notebookId: 1,
+    title: "Algebra Basics",
+    body: "Content of the note...",
+    tags: ["math", "algebra"],
+    created_at: "2025-07-02T14:00:00Z"
+
+  },
 
   tasks: {
     byId: {
